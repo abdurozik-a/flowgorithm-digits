@@ -4,10 +4,10 @@
         <attribute name="name" value="project.work"/>
         <attribute name="authors" value="User"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-19 03:22:05 "/>
+        <attribute name="saved" value="2026-12-20 11:42:12 am"/>
         <attribute name="created" value="VXNlcjtNU0k7MjAyNi0xMi0xMzswNzo1Mjo0MiBwbTsxOTkz"/>
-        <attribute name="edited" value="VXNlcjtNU0k7MjAyNi0xMi0xMzswOToxMTowNyBwbTsxOzIwOTk="/>
         <attribute name="edited" value="QXhtZWRqYW5vdi1BYmR1bGF6aXo7UEMtMDI7MjAyNi0xMi0xOTsiMDM6MjI6MDUgIjs1OzM2MDg="/>
+        <attribute name="edited" value="VXNlcjtNU0k7MjAyNi0xMi0yMDsxMTo0MjoxMiBhbTsyOzIwNzY="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -41,7 +41,7 @@
                         <output expression="&quot;&#1062;&#1080;&#1092;&#1088;: &quot; &amp; count &amp; &quot;, &#1089;&#1091;&#1084;&#1084;&#1072;: &quot; &amp; total &amp; &quot;, &#1085;&#1072;&#1086;&#1073;&#1086;&#1088;&#1086;&#1090;: &quot; &amp; rev &amp; &quot;,&quot; &amp; result" newline="True"/>
                     </then>
                     <else>
-                        <output expression="&quot; &#1086;&#1090;&#1088;&#1080;&#1094;&#1072;&#1090;&#1077;&#1083;&#1100;&#1085;&#1086;&#1077; &#1095;&#1080;&#1089;&#1083;&#1086; &#1085;&#1077; &#1087;&#1086;&#1076;&#1093;&#1086;&#1076;&#1080;&#1090;&quot;" newline="True"/>
+                        <output expression="&quot;&#1090;&#1086;&#1083;&#1100;&#1082;&#1086; &#1085;&#1077;&#1086;&#1090;&#1088;&#1080;&#1094;&#1072;&#1090;&#1077;&#1083;&#1100;&#1085;&#1099;&#1077; &#1095;&#1080;&#1089;&#1083;&#1072;&quot;" newline="True"/>
                     </else>
                 </if>
                 <input variable="num"/>
